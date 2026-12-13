@@ -1,0 +1,16 @@
+{
+  "seed": 42,
+  "raw_rows": 3003,
+  "clean_rows": 3000,
+  "duplicates_removed": 3,
+  "peak_mean_wait": 12.795543259557345,
+  "offpeak_mean_wait": 6.610578265204387,
+  "wait_difference": 6.184964994352958,
+  "t_stat": 69.5208144500469,
+  "t_pvalue": 0.0,
+  "spoof_fraud_rate": 0.4523809523809524,
+  "domestic_fraud_rate": 0.07517182130584192,
+  "chi2": 550.1978261935374,
+  "chi2_pvalue": 1.1401313914580132e-121,
+  "overall_fraud_rate": 0.15966666666666668
+}
