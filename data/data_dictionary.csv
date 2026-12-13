@@ -1,0 +1,17 @@
+column_name,meaning,type,unit,allowed_range,missing_value_code_or_handling
+call_id,Unique anonymized call record ID,Categorical/string,KT + 6 digits,Unique; non-empty,None
+call_timestamp,Date and time of call,Datetime,YYYY-MM-DD HH:MM:SS,2026-09-01 onward,None
+hour,Hour of day when call occurred,Numeric integer,hour,0–23,None
+caller_origin,Broad origin category,Categorical,category,Domestic / International,None
+international_spoof_flag,Whether international spoofing indicator is present,Binary numeric,0/1,0 or 1,None
+calls_per_hour,Estimated incoming call volume in the relevant hour,Numeric integer,calls/hour,1–120,None
+repeat_calls_24h,Repeated calls linked to same anonymized calling pattern in 24h,Numeric integer,calls,0–20 (generated values),None
+call_duration_min,Call duration,Numeric,minutes,0.2–30,None
+unique_destinations,Number of distinct called destinations in the observation window,Numeric integer,destinations,1–25,None
+complaint_history_flag,Whether a prior complaint signal exists,Binary numeric,0/1,0 or 1,None
+queue_wait_min,Wait before manual review begins,Numeric,minutes,0+,Median imputation in clean file
+manual_review_min,Time spent on manual review,Numeric,minutes,0+,None
+risk_score,Synthetic triage risk score,Numeric,0–100 points,0–100,Median imputation in clean file
+confirmed_fraud,Simulated review outcome label; 1=fraud confirmed,Binary target,0/1,0 or 1,None
+blocked_flag,Simulated operational block decision,Binary,0/1,0 or 1,None
+peak_period,Peak/off-peak indicator derived from hour,Categorical,category,Peak / Off-peak,Derived
